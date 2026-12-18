@@ -4,7 +4,7 @@
 <meta name="claude:search" content="Launch page for LeZine, a new independent zine arriving in February. Visitors join the email list, buy Issue 01 and see upcoming events. Playful hand-lettered look in teal, orange and mustard on cream, like a retro screen-printed flyer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Archivo+Black&family=Caveat+Brush&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
 <style>
 :root{--teal:#007C86;--orange:#F57C00;--mustard:#F4B400;--aqua:#A6D8D8;--bg:#F7F1E1;--text:#1A1A1A;--head:#007C86;--logo:#1A1A1A;--block:#A6D8D8;--card:#fff9ea;--line:#1A1A1A;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -12,34 +12,34 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1A1A1A;--text:#F7F1E1;--head:#A6D8D8;--logo:#F7F1E1;--block:#0d4a50;--card:#262626;--line:#F7F1E1}}
 :root[data-theme="dark"]{--bg:#1A1A1A;--text:#F7F1E1;--head:#A6D8D8;--logo:#F7F1E1;--block:#0d4a50;--card:#262626;--line:#F7F1E1}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55}
 .ink{fill:var(--logo)}.paper{fill:var(--bg)}
 .wrap{max-width:880px;margin:0 auto;padding:0 22px}
 .hero{text-align:center;padding:56px 0 40px;position:relative}
 .hero .logo{width:min(560px,90%);margin:0 auto}
 .logo svg{width:100%;height:auto;display:block}
-.hey{font-weight:800;font-size:clamp(22px,4vw,32px);margin:28px 0 6px;color:var(--head)}
-.sub{max-width:520px;margin:0 auto;font-size:19px}
+.hey{font-family:"Caveat Brush","Archivo",cursive;font-weight:400;font-size:clamp(30px,6vw,46px);line-height:1.1;margin:28px 0 6px;color:var(--head)}
+.sub{max-width:520px;margin:0 auto;font-size:20px;font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:600}
 .doodle{position:absolute;width:44px;height:44px}.heart{left:2%;top:90px;color:var(--orange);transform:rotate(-12deg)}.star{right:3%;top:150px;color:var(--teal);transform:rotate(10deg)}
 .burst{position:absolute;width:54px;height:54px;color:var(--mustard);right:8%;top:30px}
 .stripes{height:22px;background:repeating-linear-gradient(var(--teal) 0 5px,transparent 5px 11px);margin:8px 0 0;opacity:.9}
 .checker{height:36px;background:conic-gradient(var(--mustard) 25%,transparent 0 50%,var(--mustard) 0 75%,transparent 0) 0 0/36px 36px}
 section{padding:54px 0}
-h2{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 14px;color:var(--head);font-weight:800;letter-spacing:-.01em}
+h2{font-family:"Anton","Archivo",Impact,sans-serif;font-size:clamp(36px,6vw,54px);line-height:1.05;margin:0 0 14px;color:var(--head);font-weight:400;letter-spacing:.02em;text-transform:uppercase}
 .signup{background:var(--block)}
 form{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 input[type=email]{flex:1 1 240px;font:inherit;padding:14px 16px;border:3px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
-.btn,button{font:inherit;font-weight:800;background:var(--orange);color:#1A1A1A;border:3px solid #1A1A1A;border-radius:10px;padding:13px 22px;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:4px 4px 0 #1A1A1A}
+.btn,button{font:inherit;font-family:"Archivo Black","Archivo",sans-serif;font-weight:400;background:var(--orange);color:#1A1A1A;border:3px solid #1A1A1A;border-radius:10px;padding:13px 22px;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:4px 4px 0 #1A1A1A}
 .btn:hover,button:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #1A1A1A}
 .btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
 .note{font-size:15px;margin-top:10px;opacity:.85}
 .issue{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:30px;align-items:center}
 .cover{aspect-ratio:3/4;background:var(--teal);border:3px solid var(--line);border-radius:6px;box-shadow:8px 8px 0 var(--orange);display:grid;place-items:center;padding:26px;color:#F7F1E1;text-align:center;font-weight:800}
 .cover span{display:block;font-size:14px;letter-spacing:.14em;margin-top:10px;font-weight:600}
-.price{font-weight:800;font-size:22px;margin:6px 0 16px}
+.price{font-family:"Archivo Black","Archivo",sans-serif;font-weight:400;font-size:22px;margin:6px 0 16px}
 .events{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
 .events li{display:grid;grid-template-columns:90px 1fr;gap:18px;align-items:center;background:var(--card);border:3px solid var(--line);border-radius:10px;padding:14px 18px}
-.date{font-weight:800;text-align:center;line-height:1.05;color:var(--orange);font-size:30px}.date small{display:block;font-size:14px;letter-spacing:.12em;color:var(--head)}
+.date{font-family:"Anton","Archivo",Impact,sans-serif;font-weight:400;text-align:center;line-height:1.05;color:var(--orange);font-size:34px}.date small{display:block;font-size:14px;letter-spacing:.12em;color:var(--head)}
 .events b{display:block;font-size:20px}
 footer{text-align:center;padding:36px 0 44px}
 footer .logo{width:96px;margin:0 auto 14px}
